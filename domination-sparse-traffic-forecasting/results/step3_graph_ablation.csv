@@ -1,0 +1,4 @@
+graph,edges,isolated_nodes,gamma,pct_sensors,solve_time_s,status
+G_road,116132,72,557,6.72,29.27,0
+G_hybrid,134136,5,1176,14.18,60.19,1
+G_corr,35025,203,1166,14.06,0.0,0
